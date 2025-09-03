@@ -1,0 +1,3 @@
+name: ikerian-pulumi
+runtime: python
+description: Ikerian AWS Data Pipeline recreated with Pulumi
